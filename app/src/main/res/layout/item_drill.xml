@@ -1,0 +1,27 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="220dp"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@drawable/bg_card"
+    android:elevation="6dp"
+    android:layout_margin="8dp"
+    android:clipToOutline="true">
+
+    <ImageView
+        android:id="@+id/drillImage"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/drill1" />
+
+    <TextView
+        android:id="@+id/drillName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="Drill 1"
+        android:textColor="@color/dark_gray"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+</LinearLayout>
